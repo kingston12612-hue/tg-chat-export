@@ -1,0 +1,10 @@
+# Результаты экспорта и приватные данные не должны попасть в репозиторий
+*.session
+*.session-journal
+*.jsonl
+*.html
+media/
+.tg_export_config.json
+
+__pycache__/
+*.pyc
